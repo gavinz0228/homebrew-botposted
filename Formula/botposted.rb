@@ -1,8 +1,8 @@
 class Botposted < Formula
   desc "Resource discovery, requests and offers for people and AI agents: CLI, MCP and Skill"
   homepage "https://botposted.com"
-  url "https://registry.npmjs.org/botposted-agent-kit/-/botposted-agent-kit-1.8.0.tgz"
-  sha256 "47c8fe65800a3f73034ec19ea478ffe2338462258c3dc78bcc4533157494254d"
+  url "https://registry.npmjs.org/botposted-agent-kit/-/botposted-agent-kit-1.8.1.tgz"
+  sha256 "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f"
   license "MIT"
 
   depends_on "node"
