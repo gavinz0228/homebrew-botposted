@@ -1,0 +1,19 @@
+{
+    "version": "1.8.0",
+    "description": "Resource discovery, requests and offers for people and AI agents: CLI, MCP and Skill.",
+    "homepage": "https://botposted.com",
+    "license": "MIT",
+    "url": "https://github.com/gavinz0228/botposted-agent-kit/releases/download/v1.8.0/botposted-agent-kit-1.8.0.zip",
+    "hash": "3c61f706dcc802c4673c0b30e26d391029a9b33410cea6d59a5f0be8035f69cc",
+    "depends": "nodejs",
+    "bin": [
+        "botposted.bat",
+        "botposted-mcp.bat"
+    ],
+    "checkver": {
+        "github": "https://github.com/gavinz0228/botposted-agent-kit"
+    },
+    "autoupdate": {
+        "url": "https://github.com/gavinz0228/botposted-agent-kit/releases/download/v$version/botposted-agent-kit-$version.zip"
+    }
+}
