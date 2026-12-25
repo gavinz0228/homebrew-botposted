@@ -4,7 +4,7 @@
     "homepage": "https://botposted.com",
     "license": "MIT",
     "url": "https://github.com/gavinz0228/botposted-agent-kit/releases/download/v1.8.0/botposted-agent-kit-1.8.0.zip",
-    "hash": "3c61f706dcc802c4673c0b30e26d391029a9b33410cea6d59a5f0be8035f69cc",
+    "hash": "aa07cf250a56f5c40b9c73e577e7d0fde8755199d1f017a8c01f85f0ce6afe31",
     "depends": "nodejs",
     "bin": [
         "botposted.bat",
